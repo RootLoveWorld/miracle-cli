@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "module",
   "bin":{
     "miracle":"cli.js"
   },
@@ -10,9 +11,13 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "commander":"14.0.0"
+    "commander":"14.0.0",
+    "picocolors":"1.1.1",
+    "prompts":"2.4.2",
+    "table":"6.9.0",
+    "gradient-string": "3.0.0"
   },
   "keywords": [],
-  "author": "",
+  "author": "Miracle",
   "license": "ISC"
 }
