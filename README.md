@@ -4,6 +4,8 @@
 #  测试命令
 #  node cli.js init project-name --template vue-ts
 
+node cli.js init miracle-ai
+
 #  技术选型
 ## 1. 命令以及命令行参数的处理 `process.argv` / `commander` 
 ## 2. 人机交互

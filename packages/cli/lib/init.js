@@ -1,7 +1,7 @@
 // 初始化脚手架
 // 项目名称、项目路径、项目类型、项目模板等
 //const pc = require('picocolors');
-import fs from 'fs-extra';
+import fs,{copy} from 'fs-extra';
 import path from 'path';
 import { promisify } from 'util';
 import pc from 'picocolors';
@@ -71,7 +71,12 @@ console.log(coolGradient(JSON.stringify(result)))
 
     console.log(pc.green(templatePath))
 
-    copyTemplateFiles(templatePath,projectPath,{name,version:'1.0.0'})
+    // 拼接模版路径
+    const templatePath2 = path.resolve(__dirname,`../../templates/${result["项目模板"]}`)
+
+    copy(templatePath2,`${process.cwd()}/${projectName}`)
+
+    //copyTemplateFiles(templatePath,projectPath,{name,version:'1.0.0'})
 
 
 
