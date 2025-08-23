@@ -1,5 +1,5 @@
 {
-  "name": "cli",
+  "name": "miracle-cli/cli",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -8,6 +8,8 @@
     "miracle":"cli.js"
   },
   "scripts": {
+    "dev":"node cli.js",
+    "mi":"node index.js --mode development",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
